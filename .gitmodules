@@ -8,3 +8,8 @@
 	url = https://github.com/nordicsemi/nrfx
 	branch = master
 	shallow = true
+[submodule "vendor/RTT"]
+	path = vendor/RTT
+	url = https://github.com/SEGGERMicro/RTT
+	branch = main
+	shallow = true

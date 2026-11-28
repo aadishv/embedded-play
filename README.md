@@ -1,5 +1,11 @@
 # roomba
 
+todo
+- handroll rtt implementation for lols
+- get async stuff working
+- try(?) to get std module working(?????!)
+- figure out interrupts
+
 first non-slopped embedded project yay!
 - cmake file (toolchain-arm-none-eabi.cmake) is used by cmake to know where compiler, linker, etc. are to shell out to [source](https://github.com/greatscottgadgets/hackrf/blob/main/firmware/toolchain-arm-cortex-m.cmake)
 - cpu flags [source](https://github.com/embedded-office/cmake-scripts/blob/main/toolchain-gcc_cortex-m33.cmake), to get them yourself i think(?) you'd cross reference the m33 specs against [this](https://gcc.gnu.org/onlinedocs/gcc/ARM-Options.html)
