@@ -1,0 +1,10 @@
+[submodule "vendor/CMSIS_6"]
+	path = vendor/CMSIS_6
+	url = https://github.com/ARM-software/CMSIS_6
+	branch = main
+	shallow = true
+[submodule "vendor/nrfx"]
+	path = vendor/nrfx
+	url = https://github.com/nordicsemi/nrfx
+	branch = master
+	shallow = true
